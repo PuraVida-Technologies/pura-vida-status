@@ -1,7 +1,7 @@
 url: https://pay.puravidabitcoin.io/
-status: up
-code: 200
-responseTime: 358
-lastUpdated: 2026-11-27T23:10:29.569Z
+status: down
+code: 503
+responseTime: 108
+lastUpdated: 2026-11-28T22:56:25.722Z
 startTime: 2023-12-26T01:29:32.380Z
 generator: Upptime <https://github.com/upptime/upptime>

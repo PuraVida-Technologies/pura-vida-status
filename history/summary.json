@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 162,
-    "timeDay": 81,
-    "timeWeek": 158,
-    "timeMonth": 142,
+    "timeDay": 90,
+    "timeWeek": 148,
+    "timeMonth": 135,
     "timeYear": 140,
     "dailyMinutesDown": {}
   },
@@ -24,18 +24,17 @@
     "slug": "pura-vida-pay",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.28%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 796,
-    "timeDay": 541,
-    "timeWeek": 991,
-    "timeMonth": 845,
-    "timeYear": 884,
+    "time": 797,
+    "timeDay": 654,
+    "timeWeek": 1014,
+    "timeMonth": 851,
+    "timeYear": 883,
     "dailyMinutesDown": {
-      "2026-08-10": 15,
-      "2026-11-28": 10
+      "2026-08-10": 15
     }
   },
   {
@@ -49,10 +48,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 368,
-    "timeDay": 480,
-    "timeWeek": 465,
-    "timeMonth": 437,
+    "time": 369,
+    "timeDay": 518,
+    "timeWeek": 404,
+    "timeMonth": 440,
     "timeYear": 403,
     "dailyMinutesDown": {
       "2026-04-26": 20,
@@ -73,10 +72,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 224,
-    "timeDay": 141,
-    "timeWeek": 206,
+    "timeDay": 363,
+    "timeWeek": 245,
     "timeMonth": 235,
-    "timeYear": 223,
+    "timeYear": 224,
     "dailyMinutesDown": {}
   },
   {
@@ -86,14 +85,14 @@
     "slug": "service-monitoring-system",
     "status": "up",
     "uptime": "99.02%",
-    "uptimeDay": "99.29%",
-    "uptimeWeek": "79.09%",
-    "uptimeMonth": "95.10%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "79.19%",
+    "uptimeMonth": "95.12%",
     "uptimeYear": "99.02%",
     "time": 287,
-    "timeDay": 234,
-    "timeWeek": 228,
-    "timeMonth": 294,
+    "timeDay": 238,
+    "timeWeek": 229,
+    "timeMonth": 293,
     "timeYear": 287,
     "dailyMinutesDown": {
       "2026-07-19": 64,
@@ -107,8 +106,7 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498,
-      "2026-11-28": 10
+      "2026-11-25": 498
     }
   }
 ]

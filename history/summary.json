@@ -66,7 +66,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.atm.puravidabitcoin.io.ico",
     "slug": "pura-vida-at-ms",
     "status": "up",
-    "uptime": "89.01%",
+    "uptime": "89.02%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -83,17 +83,17 @@
     "url": "https://status.detail.puravidabitcoin.io/",
     "icon": "https://icons.duckduckgo.com/ip3/status.detail.puravidabitcoin.io.ico",
     "slug": "service-monitoring-system",
-    "status": "up",
+    "status": "down",
     "uptime": "99.03%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "79.19%",
     "uptimeMonth": "95.12%",
     "uptimeYear": "99.03%",
-    "time": 287,
-    "timeDay": 242,
-    "timeWeek": 231,
-    "timeMonth": 293,
-    "timeYear": 287,
+    "time": 286,
+    "timeDay": 199,
+    "timeWeek": 233,
+    "timeMonth": 292,
+    "timeYear": 286,
     "dailyMinutesDown": {
       "2026-07-19": 64,
       "2026-07-20": 100,
@@ -106,7 +106,8 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498
+      "2026-11-25": 498,
+      "2026-11-30": 0
     }
   }
 ]

@@ -83,15 +83,15 @@
     "url": "https://status.detail.puravidabitcoin.io/",
     "icon": "https://icons.duckduckgo.com/ip3/status.detail.puravidabitcoin.io.ico",
     "slug": "service-monitoring-system",
-    "status": "up",
+    "status": "down",
     "uptime": "99.06%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "95.12%",
     "uptimeYear": "99.06%",
     "time": 286,
-    "timeDay": 279,
-    "timeWeek": 263,
+    "timeDay": 259,
+    "timeWeek": 261,
     "timeMonth": 283,
     "timeYear": 286,
     "dailyMinutesDown": {
@@ -106,7 +106,8 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498
+      "2026-11-25": 498,
+      "2026-12-06": 0
     }
   }
 ]

@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 162,
-    "timeDay": 123,
-    "timeWeek": 147,
-    "timeMonth": 150,
+    "time": 161,
+    "timeDay": 111,
+    "timeWeek": 148,
+    "timeMonth": 151,
     "timeYear": 140,
     "dailyMinutesDown": {}
   },
@@ -29,10 +29,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 800,
-    "timeDay": 820,
-    "timeWeek": 731,
-    "timeMonth": 855,
-    "timeYear": 878,
+    "timeDay": 638,
+    "timeWeek": 729,
+    "timeMonth": 857,
+    "timeYear": 877,
     "dailyMinutesDown": {
       "2026-08-10": 15
     }
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 371,
-    "timeDay": 303,
-    "timeWeek": 362,
-    "timeMonth": 418,
+    "timeDay": 435,
+    "timeWeek": 377,
+    "timeMonth": 413,
     "timeYear": 402,
     "dailyMinutesDown": {
       "2026-04-26": 20,
@@ -72,10 +72,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 226,
-    "timeDay": 314,
-    "timeWeek": 297,
-    "timeMonth": 253,
-    "timeYear": 226,
+    "timeDay": 360,
+    "timeWeek": 321,
+    "timeMonth": 249,
+    "timeYear": 227,
     "dailyMinutesDown": {}
   },
   {
@@ -84,15 +84,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.detail.puravidabitcoin.io.ico",
     "slug": "service-monitoring-system",
     "status": "up",
-    "uptime": "99.06%",
-    "uptimeDay": "99.44%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "95.10%",
-    "uptimeYear": "99.06%",
+    "uptime": "99.07%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "95.12%",
+    "uptimeYear": "99.07%",
     "time": 288,
-    "timeDay": 434,
-    "timeWeek": 341,
-    "timeMonth": 286,
+    "timeDay": 438,
+    "timeWeek": 347,
+    "timeMonth": 284,
     "timeYear": 288,
     "dailyMinutesDown": {
       "2026-07-19": 64,
@@ -106,8 +106,7 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498,
-      "2026-12-07": 8
+      "2026-11-25": 498
     }
   }
 ]

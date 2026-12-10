@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 161,
-    "timeDay": 26,
-    "timeWeek": 141,
-    "timeMonth": 145,
+    "timeDay": 122,
+    "timeWeek": 123,
+    "timeMonth": 139,
     "timeYear": 140,
     "dailyMinutesDown": {}
   },
@@ -28,10 +28,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 805,
-    "timeDay": 2452,
-    "timeWeek": 1007,
-    "timeMonth": 910,
+    "time": 806,
+    "timeDay": 762,
+    "timeWeek": 956,
+    "timeMonth": 904,
     "timeYear": 883,
     "dailyMinutesDown": {
       "2026-08-10": 15
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 371,
-    "timeDay": 250,
-    "timeWeek": 362,
-    "timeMonth": 393,
+    "timeDay": 331,
+    "timeWeek": 350,
+    "timeMonth": 391,
     "timeYear": 401,
     "dailyMinutesDown": {
       "2026-04-26": 20,
@@ -71,11 +71,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 225,
-    "timeDay": 45,
-    "timeWeek": 288,
-    "timeMonth": 242,
-    "timeYear": 226,
+    "time": 226,
+    "timeDay": 549,
+    "timeWeek": 319,
+    "timeMonth": 251,
+    "timeYear": 227,
     "dailyMinutesDown": {}
   },
   {
@@ -85,14 +85,14 @@
     "slug": "service-monitoring-system",
     "status": "up",
     "uptime": "99.07%",
-    "uptimeDay": "99.26%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "95.10%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "95.20%",
     "uptimeYear": "99.07%",
     "time": 288,
-    "timeDay": 255,
-    "timeWeek": 333,
-    "timeMonth": 286,
+    "timeDay": 307,
+    "timeWeek": 320,
+    "timeMonth": 285,
     "timeYear": 288,
     "dailyMinutesDown": {
       "2026-07-19": 64,
@@ -106,8 +106,7 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498,
-      "2026-12-09": 11
+      "2026-11-25": 498
     }
   }
 ]

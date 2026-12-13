@@ -1,7 +1,7 @@
 url: https://status.detail.puravidabitcoin.io/
-status: down
-code: 503
-responseTime: 142
-lastUpdated: 2026-12-13T14:29:43.035Z
+status: up
+code: 200
+responseTime: 175
+lastUpdated: 2026-12-13T14:37:35.028Z
 startTime: 2026-05-24T04:31:26.469Z
 generator: Upptime <https://github.com/upptime/upptime>

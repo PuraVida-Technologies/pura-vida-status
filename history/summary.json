@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 161,
-    "timeDay": 131,
-    "timeWeek": 119,
-    "timeMonth": 140,
+    "timeDay": 175,
+    "timeWeek": 126,
+    "timeMonth": 142,
     "timeYear": 140,
     "dailyMinutesDown": {}
   },
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 805,
-    "timeDay": 534,
-    "timeWeek": 890,
-    "timeMonth": 839,
-    "timeYear": 879,
+    "time": 806,
+    "timeDay": 757,
+    "timeWeek": 881,
+    "timeMonth": 844,
+    "timeYear": 878,
     "dailyMinutesDown": {
       "2026-08-10": 15
     }
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 371,
-    "timeDay": 324,
-    "timeWeek": 324,
-    "timeMonth": 374,
+    "timeDay": 298,
+    "timeWeek": 323,
+    "timeMonth": 371,
     "timeYear": 400,
     "dailyMinutesDown": {
       "2026-04-26": 20,
@@ -66,15 +66,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.atm.puravidabitcoin.io.ico",
     "slug": "pura-vida-at-ms",
     "status": "up",
-    "uptime": "89.16%",
+    "uptime": "89.17%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 225,
-    "timeDay": 223,
-    "timeWeek": 271,
-    "timeMonth": 248,
+    "timeDay": 244,
+    "timeWeek": 261,
+    "timeMonth": 253,
     "timeYear": 227,
     "dailyMinutesDown": {}
   },
@@ -85,14 +85,14 @@
     "slug": "service-monitoring-system",
     "status": "up",
     "uptime": "99.09%",
-    "uptimeDay": "99.44%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "95.19%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "95.21%",
     "uptimeYear": "99.09%",
     "time": 285,
-    "timeDay": 193,
-    "timeWeek": 272,
-    "timeMonth": 277,
+    "timeDay": 199,
+    "timeWeek": 273,
+    "timeMonth": 247,
     "timeYear": 285,
     "dailyMinutesDown": {
       "2026-07-19": 64,
@@ -106,8 +106,7 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498,
-      "2026-12-13": 8
+      "2026-11-25": 498
     }
   }
 ]

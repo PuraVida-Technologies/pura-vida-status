@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 160,
-    "timeDay": 61,
-    "timeWeek": 126,
-    "timeMonth": 140,
+    "time": 159,
+    "timeDay": 87,
+    "timeWeek": 121,
+    "timeMonth": 136,
     "timeYear": 139,
     "dailyMinutesDown": {}
   },
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 805,
-    "timeDay": 264,
-    "timeWeek": 701,
-    "timeMonth": 860,
+    "timeDay": 683,
+    "timeWeek": 690,
+    "timeMonth": 851,
     "timeYear": 878,
     "dailyMinutesDown": {
       "2026-08-10": 15
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 371,
-    "timeDay": 279,
-    "timeWeek": 315,
-    "timeMonth": 370,
+    "timeDay": 409,
+    "timeWeek": 326,
+    "timeMonth": 371,
     "timeYear": 399,
     "dailyMinutesDown": {
       "2026-04-26": 20,
@@ -72,9 +72,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 225,
-    "timeDay": 64,
-    "timeWeek": 256,
-    "timeMonth": 251,
+    "timeDay": 390,
+    "timeWeek": 233,
+    "timeMonth": 255,
     "timeYear": 227,
     "dailyMinutesDown": {}
   },
@@ -84,14 +84,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.detail.puravidabitcoin.io.ico",
     "slug": "service-monitoring-system",
     "status": "up",
-    "uptime": "99.10%",
-    "uptimeDay": "99.56%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "95.20%",
-    "uptimeYear": "99.10%",
+    "uptime": "99.11%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "95.21%",
+    "uptimeYear": "99.11%",
     "time": 284,
-    "timeDay": 186,
-    "timeWeek": 218,
+    "timeDay": 234,
+    "timeWeek": 215,
     "timeMonth": 249,
     "timeYear": 284,
     "dailyMinutesDown": {
@@ -106,8 +106,7 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498,
-      "2026-12-16": 6
+      "2026-11-25": 498
     }
   }
 ]

@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 159,
-    "timeDay": 87,
-    "timeWeek": 121,
-    "timeMonth": 136,
-    "timeYear": 139,
+    "timeDay": 203,
+    "timeWeek": 119,
+    "timeMonth": 138,
+    "timeYear": 140,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 805,
-    "timeDay": 683,
-    "timeWeek": 690,
-    "timeMonth": 851,
-    "timeYear": 878,
+    "time": 804,
+    "timeDay": 449,
+    "timeWeek": 646,
+    "timeMonth": 817,
+    "timeYear": 876,
     "dailyMinutesDown": {
       "2026-08-10": 15
     }
@@ -49,10 +49,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 371,
-    "timeDay": 409,
-    "timeWeek": 326,
+    "timeDay": 242,
+    "timeWeek": 303,
     "timeMonth": 371,
-    "timeYear": 399,
+    "timeYear": 398,
     "dailyMinutesDown": {
       "2026-04-26": 20,
       "2026-05-14": 57,
@@ -66,16 +66,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.atm.puravidabitcoin.io.ico",
     "slug": "pura-vida-at-ms",
     "status": "up",
-    "uptime": "89.20%",
+    "uptime": "89.21%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 225,
-    "timeDay": 390,
-    "timeWeek": 233,
-    "timeMonth": 255,
-    "timeYear": 227,
+    "time": 226,
+    "timeDay": 236,
+    "timeWeek": 219,
+    "timeMonth": 256,
+    "timeYear": 228,
     "dailyMinutesDown": {}
   },
   {
@@ -84,14 +84,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.detail.puravidabitcoin.io.ico",
     "slug": "service-monitoring-system",
     "status": "up",
-    "uptime": "99.10%",
-    "uptimeDay": "99.52%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "95.20%",
-    "uptimeYear": "99.10%",
+    "uptime": "99.11%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "95.21%",
+    "uptimeYear": "99.11%",
     "time": 284,
-    "timeDay": 215,
-    "timeWeek": 212,
+    "timeDay": 217,
+    "timeWeek": 213,
     "timeMonth": 245,
     "timeYear": 284,
     "dailyMinutesDown": {
@@ -106,8 +106,7 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498,
-      "2026-12-17": 7
+      "2026-11-25": 498
     }
   }
 ]

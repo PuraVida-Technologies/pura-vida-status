@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 159,
-    "timeDay": 203,
-    "timeWeek": 119,
+    "timeDay": 115,
+    "timeWeek": 121,
     "timeMonth": 138,
-    "timeYear": 140,
+    "timeYear": 139,
     "dailyMinutesDown": {}
   },
   {
@@ -24,18 +24,17 @@
     "slug": "pura-vida-pay",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.50%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 804,
-    "timeDay": 412,
-    "timeWeek": 590,
-    "timeMonth": 792,
-    "timeYear": 873,
+    "timeDay": 408,
+    "timeWeek": 609,
+    "timeMonth": 787,
+    "timeYear": 871,
     "dailyMinutesDown": {
-      "2026-08-10": 15,
-      "2026-12-18": 7
+      "2026-08-10": 15
     }
   },
   {
@@ -50,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 371,
-    "timeDay": 242,
-    "timeWeek": 303,
-    "timeMonth": 371,
+    "timeDay": 317,
+    "timeWeek": 317,
+    "timeMonth": 369,
     "timeYear": 398,
     "dailyMinutesDown": {
       "2026-04-26": 20,
@@ -67,16 +66,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.atm.puravidabitcoin.io.ico",
     "slug": "pura-vida-at-ms",
     "status": "up",
-    "uptime": "89.21%",
+    "uptime": "89.22%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 226,
-    "timeDay": 236,
-    "timeWeek": 219,
-    "timeMonth": 256,
-    "timeYear": 228,
+    "time": 225,
+    "timeDay": 190,
+    "timeWeek": 236,
+    "timeMonth": 252,
+    "timeYear": 227,
     "dailyMinutesDown": {}
   },
   {
@@ -86,13 +85,13 @@
     "slug": "service-monitoring-system",
     "status": "up",
     "uptime": "99.11%",
-    "uptimeDay": "99.52%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "95.20%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "95.21%",
     "uptimeYear": "99.11%",
     "time": 283,
-    "timeDay": 223,
-    "timeWeek": 215,
+    "timeDay": 231,
+    "timeWeek": 217,
     "timeMonth": 244,
     "timeYear": 283,
     "dailyMinutesDown": {
@@ -107,8 +106,7 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498,
-      "2026-12-18": 7
+      "2026-11-25": 498
     }
   }
 ]

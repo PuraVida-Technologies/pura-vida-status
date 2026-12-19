@@ -22,20 +22,20 @@
     "url": "https://pay.puravidabitcoin.io/",
     "icon": "https://icons.duckduckgo.com/ip3/pay.puravidabitcoin.io.ico",
     "slug": "pura-vida-pay",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.53%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 803,
-    "timeDay": 336,
+    "time": 801,
+    "timeDay": 412,
     "timeWeek": 571,
-    "timeMonth": 771,
-    "timeYear": 869,
+    "timeMonth": 765,
+    "timeYear": 868,
     "dailyMinutesDown": {
       "2026-08-10": 15,
-      "2026-12-19": 0
+      "2026-12-19": 7
     }
   },
   {
@@ -84,15 +84,15 @@
     "url": "https://status.detail.puravidabitcoin.io/",
     "icon": "https://icons.duckduckgo.com/ip3/status.detail.puravidabitcoin.io.ico",
     "slug": "service-monitoring-system",
-    "status": "down",
-    "uptime": "99.12%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.21%",
-    "uptimeYear": "99.12%",
+    "status": "up",
+    "uptime": "99.11%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "95.20%",
+    "uptimeYear": "99.11%",
     "time": 283,
-    "timeDay": 232,
-    "timeWeek": 219,
+    "timeDay": 238,
+    "timeWeek": 220,
     "timeMonth": 244,
     "timeYear": 283,
     "dailyMinutesDown": {
@@ -108,7 +108,7 @@
       "2026-11-27": 160,
       "2026-11-26": 1440,
       "2026-11-25": 498,
-      "2026-12-19": 0
+      "2026-12-19": 6
     }
   }
 ]

@@ -35,16 +35,6 @@ sites:
 # Payment Forwarding) were moved to the OneUptime pages above and removed
 # here on purpose; the Signer in particular should not be on the public page.
 
-# Private Resources; we should transplant these elsewhere.
-#  - name: Admin Market - Pura Vida Bitcoin
-#    url: https://admin.market.puravidabitcoin.io/
-#  - name: Specter - Pura Vida Bitcoin
-#    url: https://specter.puravidabitcoin.io/
-#  - name: Admin - Pura Vida Bitcoin
-#    url: https://admin.puravidabitcoin.io/
-#  - name: ArgoCD - Pura Vida Bitcoin
-#    url: https://argocd.puravidabitcoin.io/
-
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
   cname: status.puravidabitcoin.io

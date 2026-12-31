@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 156,
-    "timeDay": 96,
-    "timeWeek": 98,
-    "timeMonth": 117,
+    "timeDay": 195,
+    "timeWeek": 110,
+    "timeMonth": 120,
     "timeYear": 138,
     "dailyMinutesDown": {}
   },
@@ -29,10 +29,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 806,
-    "timeDay": 1356,
-    "timeWeek": 728,
-    "timeMonth": 715,
-    "timeYear": 861,
+    "timeDay": 550,
+    "timeWeek": 740,
+    "timeMonth": 710,
+    "timeYear": 860,
     "dailyMinutesDown": {
       "2026-08-10": 15
     }
@@ -49,10 +49,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 372,
-    "timeDay": 315,
-    "timeWeek": 331,
-    "timeMonth": 336,
-    "timeYear": 396,
+    "timeDay": 241,
+    "timeWeek": 330,
+    "timeMonth": 333,
+    "timeYear": 395,
     "dailyMinutesDown": {
       "2026-04-26": 20,
       "2026-05-14": 57,
@@ -66,16 +66,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.atm.puravidabitcoin.io.ico",
     "slug": "pura-vida-at-ms",
     "status": "up",
-    "uptime": "89.34%",
+    "uptime": "89.35%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 224,
-    "timeDay": 108,
-    "timeWeek": 176,
-    "timeMonth": 245,
-    "timeYear": 227,
+    "timeDay": 216,
+    "timeWeek": 191,
+    "timeMonth": 244,
+    "timeYear": 226,
     "dailyMinutesDown": {}
   },
   {
@@ -85,15 +85,15 @@
     "slug": "service-monitoring-system",
     "status": "up",
     "uptime": "99.16%",
-    "uptimeDay": "99.04%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.16%",
-    "time": 281,
-    "timeDay": 174,
-    "timeWeek": 231,
-    "timeMonth": 250,
-    "timeYear": 281,
+    "time": 280,
+    "timeDay": 185,
+    "timeWeek": 233,
+    "timeMonth": 249,
+    "timeYear": 280,
     "dailyMinutesDown": {
       "2026-07-19": 64,
       "2026-07-20": 100,
@@ -106,8 +106,7 @@
       "2026-11-12": 7,
       "2026-11-27": 160,
       "2026-11-26": 1440,
-      "2026-11-25": 498,
-      "2026-12-30": 14
+      "2026-11-25": 498
     }
   }
 ]
